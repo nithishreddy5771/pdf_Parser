@@ -1,0 +1,46 @@
+# Core FastAPI and web framework
+fastapi>=0.100.0,<0.110.0
+uvicorn[standard]>=0.20.0,<0.30.0
+pydantic>=2.0.0,<3.0.0
+python-multipart>=0.0.5,<0.1.0
+
+# Security and Authentication
+python-jose[cryptography]>=3.3.0,<4.0.0
+passlib[bcrypt]>=1.7.0,<2.0.0
+cryptography>=40.0.0,<42.0.0
+
+# Machine Learning and AI
+sentence-transformers>=2.2.0,<3.0.0
+torch>=2.0.0,<3.0.0
+transformers>=4.30.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+Pillow>=10.0.0,<11.0.0
+
+# Vector Database
+qdrant-client>=1.6.0,<2.0.0
+
+# Async file operations
+aiofiles>=23.0.0,<24.0.0
+
+# Rate limiting and caching
+slowapi>=0.1.8,<0.2.0
+redis>=4.5.0,<6.0.0
+
+# HTTP requests and utilities
+requests>=2.30.0,<3.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Development and testing (optional)
+pytest>=7.0.0,<8.0.0
+pytest-asyncio>=0.20.0,<0.25.0
+httpx>=0.24.0,<0.30.0
+
+# Production WSGI server
+gunicorn>=20.0.0,<22.0.0
+
+# Monitoring and logging
+prometheus-client>=0.15.0,<0.20.0
+
+# Additional utilities
+click>=8.0.0,<9.0.0
+python-dateutil>=2.8.0,<3.0.0
